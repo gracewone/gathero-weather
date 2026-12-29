@@ -1,0 +1,32 @@
+name: 광주 날씨 업데이트
+
+on:
+  schedule:
+    # 한 시간에 네 번 부른다. GitHub는 예약을 자주 건너뛰어서 여유를 둔다
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch: # Actions 화면에서 직접 실행하는 버튼
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weather
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: 날씨 받기
+        env:
+          KMA_AUTH_KEY: ${{ secrets.KMA_AUTH_KEY }}
+        run: python3 fetch_weather.py
+      - name: 바뀐 날씨 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weather.json
+          git commit -m "광주 날씨 업데이트"
+          git pull --rebase
+          git push
