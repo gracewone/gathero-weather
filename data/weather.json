@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T12:20:00+09:00",
+  "updated": "2026-12-29T12:50:00+09:00",
   "items": [
     {
       "gu": "donggu",
@@ -48,8 +48,8 @@
     },
     {
       "gu": "gwangsan",
-      "kind": "clear",
-      "label": "맑음",
+      "kind": "cloudy",
+      "label": "구름많음",
       "temp": 4.7,
       "humidity": 64.0,
       "rain": 0.0,
