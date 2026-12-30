@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T12:36:14+09:00",
+  "updated": "2026-12-30T12:50:00+09:00",
   "items": [
     {
       "gu": "donggu",
@@ -37,8 +37,8 @@
     },
     {
       "gu": "bukgu",
-      "kind": "clear",
-      "label": "맑음",
+      "kind": "cloudy",
+      "label": "구름많음",
       "temp": 5.6,
       "humidity": 53.0,
       "rain": 0.0,
@@ -48,8 +48,8 @@
     },
     {
       "gu": "gwangsan",
-      "kind": "clear",
-      "label": "맑음",
+      "kind": "cloudy",
+      "label": "구름많음",
       "temp": 4.1,
       "humidity": 62.0,
       "rain": 0.0,
