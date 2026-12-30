@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-31T05:20:00+09:00",
+  "updated": "2026-12-31T05:50:00+09:00",
   "items": [
     {
       "gu": "donggu",
       "kind": "cloudy",
-      "label": "구름많음",
+      "label": "흐림",
       "temp": 0.6,
       "humidity": 84.0,
       "rain": 0.0,
@@ -27,7 +27,7 @@
     {
       "gu": "namgu",
       "kind": "cloudy",
-      "label": "구름많음",
+      "label": "흐림",
       "temp": 0.6,
       "humidity": 84.0,
       "rain": 0.0,
@@ -38,7 +38,7 @@
     {
       "gu": "bukgu",
       "kind": "cloudy",
-      "label": "구름많음",
+      "label": "흐림",
       "temp": 2.0,
       "humidity": 77.0,
       "rain": 0.0,
