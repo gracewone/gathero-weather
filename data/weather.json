@@ -1,38 +1,38 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:56:48+09:00",
+  "updated": "2026-12-30T19:20:00+09:00",
   "items": [
     {
       "gu": "donggu",
       "kind": "cloudy",
       "label": "흐림",
-      "temp": 4.6,
+      "temp": 4.5,
       "humidity": 59.0,
       "rain": 0.0,
-      "wind": 0.4,
-      "observed": "2026-12-30T18:00:00+09:00",
+      "wind": 0.2,
+      "observed": "2026-12-30T19:00:00+09:00",
       "source": "기상청"
     },
     {
       "gu": "seogu",
       "kind": "cloudy",
       "label": "흐림",
-      "temp": 4.6,
+      "temp": 4.5,
       "humidity": 59.0,
       "rain": 0.0,
-      "wind": 0.4,
-      "observed": "2026-12-30T18:00:00+09:00",
+      "wind": 0.2,
+      "observed": "2026-12-30T19:00:00+09:00",
       "source": "기상청"
     },
     {
       "gu": "namgu",
       "kind": "cloudy",
       "label": "흐림",
-      "temp": 4.6,
+      "temp": 4.5,
       "humidity": 59.0,
       "rain": 0.0,
-      "wind": 0.4,
-      "observed": "2026-12-30T18:00:00+09:00",
+      "wind": 0.2,
+      "observed": "2026-12-30T19:00:00+09:00",
       "source": "기상청"
     },
     {
@@ -40,21 +40,21 @@
       "kind": "cloudy",
       "label": "흐림",
       "temp": 5.8,
-      "humidity": 57.0,
+      "humidity": 58.0,
       "rain": 0.0,
-      "wind": 1.2,
-      "observed": "2026-12-30T18:00:00+09:00",
+      "wind": 1.0,
+      "observed": "2026-12-30T19:00:00+09:00",
       "source": "기상청"
     },
     {
       "gu": "gwangsan",
       "kind": "cloudy",
       "label": "흐림",
-      "temp": 3.3,
-      "humidity": 76.0,
+      "temp": 2.8,
+      "humidity": 79.0,
       "rain": 0.0,
-      "wind": 1.7,
-      "observed": "2026-12-30T18:00:00+09:00",
+      "wind": 0.9,
+      "observed": "2026-12-30T19:00:00+09:00",
       "source": "기상청"
     }
   ]
