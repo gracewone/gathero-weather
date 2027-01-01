@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-02T03:20:00+09:00",
+  "updated": "2027-01-02T03:50:00+09:00",
   "items": [
     {
       "gu": "donggu",
@@ -38,7 +38,7 @@
     {
       "gu": "bukgu",
       "kind": "cloudy",
-      "label": "구름많음",
+      "label": "흐림",
       "temp": -2.0,
       "humidity": 83.0,
       "rain": 0.0,
