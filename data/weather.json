@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2027-01-02T18:20:00+09:00",
+  "updated": "2027-01-02T18:50:00+09:00",
   "items": [
     {
       "gu": "donggu",
-      "kind": "cloudy",
-      "label": "구름많음",
+      "kind": "clear",
+      "label": "맑음",
       "temp": -2.1,
       "humidity": 78.0,
       "rain": 0.0,
@@ -15,8 +15,8 @@
     },
     {
       "gu": "seogu",
-      "kind": "cloudy",
-      "label": "흐림",
+      "kind": "clear",
+      "label": "맑음",
       "temp": -2.1,
       "humidity": 78.0,
       "rain": 0.0,
@@ -26,8 +26,8 @@
     },
     {
       "gu": "namgu",
-      "kind": "cloudy",
-      "label": "구름많음",
+      "kind": "clear",
+      "label": "맑음",
       "temp": -2.1,
       "humidity": 78.0,
       "rain": 0.0,
@@ -37,8 +37,8 @@
     },
     {
       "gu": "bukgu",
-      "kind": "cloudy",
-      "label": "구름많음",
+      "kind": "clear",
+      "label": "맑음",
       "temp": -2.2,
       "humidity": 78.0,
       "rain": 0.0,
@@ -48,8 +48,8 @@
     },
     {
       "gu": "gwangsan",
-      "kind": "cloudy",
-      "label": "흐림",
+      "kind": "clear",
+      "label": "맑음",
       "temp": -2.1,
       "humidity": 88.0,
       "rain": 0.0,
